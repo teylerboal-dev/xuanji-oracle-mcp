@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xuanji-oracle-mcp"
+version = "0.1.0"
+description = "Deterministic Chinese Four Pillars Bazi, 80-Year Life K-Line, Qimen Dunjia & Taoist Daily Oracle MCP server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "model-context-protocol", "bazi", "chinese-astrology", "qimen", "astronomy"]
+
+[project.urls]
+Homepage = "https://xuanjioracle.com/mcp-guide"
+Repository = "https://github.com/teylerboal-dev/xuanji-oracle-mcp"
+
+[project.scripts]
+xuanji-oracle-mcp = "xuanji_mcp:main"
+
+[tool.setuptools]
+py-modules = ["xuanji_mcp"]
